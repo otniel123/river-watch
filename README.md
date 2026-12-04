@@ -1,5 +1,7 @@
 # 🌊 River Watch
 
+[![CI](https://github.com/otniel123/river-watch/actions/workflows/ci.yml/badge.svg)](https://github.com/otniel123/river-watch/actions/workflows/ci.yml)
+
 A **river level monitoring and flood alert system**, initially focused on the **Itajaí Valley (Santa Catarina, Brazil)**.
 
 River Watch ingests hydrological station data from **ANA (Brazil's National Water Agency)** plus weather and hydrological forecasts from **Open-Meteo / Flood API (GloFAS)**, computes a **risk level per region**, and dispatches **Telegram alerts** to subscribed users.
