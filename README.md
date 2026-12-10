@@ -8,6 +8,9 @@ River Watch ingests hydrological station data from **ANA (Brazil's National Wate
 
 > ⚠️ Active development — MVP (v0.1.0) in progress. See the [issues](https://github.com/otniel123/river-watch/issues) for the detailed roadmap.
 
+For a visual overview of the system architecture, see the
+[Architecture Diagrams](docs/architecture/diagrams.md).
+
 ---
 
 ## 🎯 Goals
